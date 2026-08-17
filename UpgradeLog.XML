@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="BF4_Sweg">
+</Property><Property Name="Solution File" Value="C:\Users\Mathieu\Desktop\BF4_Sweg\BF4_Sweg.sln">
+</Property><Property Name="User Options File" Value="C:\Users\Mathieu\Desktop\BF4_Sweg\BF4_Sweg.suo">
+</Property><Property Name="Date" Value="Friday, February 23, 2018">
+</Property><Property Name="Time" Value="1:37 AM">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="BF4_Sweg.sln" Description="File successfully backed up as C:\Users\Mathieu\Desktop\BF4_Sweg\BF4_Sweg.sln.old">
+</Event><Event ErrorLevel="0" Project="" Source="BF4_Sweg.suo" Description="File successfully backed up as C:\Users\Mathieu\Desktop\BF4_Sweg\BF4_Sweg.suo.old">
+</Event><Event ErrorLevel="3" Project="BF4_Sweg" Source="BF4_Sweg\BF4_Sweg.vcxproj" Description="No Conversion Required">
+</Event><Event ErrorLevel="2" Project="BF4_Sweg" Source="BF4_Sweg\BF4_Sweg.vcxproj" Description="">
+</Event><Event ErrorLevel="0" Project="" Source="BF4_Sweg.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="BF4_Sweg.sln" Description="Converted">
+</Event></UpgradeLog>
